@@ -1,0 +1,46 @@
+<project xmlns="https://apache.maven.org/4.0.0/POM"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema"
+         xsi:schemaLocation="https://apache.maven.org/4.0.0/POM">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.example</groupId>
+    <artifactId>hello-demo</artifactId>
+    <version>1.0.0</version>
+
+    <packaging>ear</packaging>
+
+    <name>Hello Demo</name>
+    <description>A simple hello file for POM disection</description>
+
+    <dependencies>
+      <dependency>
+          <groupId>org.junit.jupiter</groupId>
+          <artifactId>junit-jupiter</artifactId>
+          <version>5.11.0</version>
+          <scope>test</scope>
+      </dependency>
+    </dependencies>
+
+    <build>
+      <plugins>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-ear-plugin</artifactId>
+
+          <configuration>
+            <archive>
+                <manifest>
+                    <mainClass>com.example.App</mainClass>
+                </manifest>
+            </archive>
+          </configuration>
+        </plugin>
+      </plugins>
+    </build>
+
+    <profiles>
+
+    </profiles>
+
+</project>
