@@ -8,7 +8,7 @@
     <artifactId>hello-demo</artifactId>
     <version>1.0.0</version>
 
-    <packaging>ear</packaging>
+    <packaging>jar</packaging>
 
     <name>Hello Demo</name>
     <description>A simple hello file for POM disection</description>
@@ -26,7 +26,7 @@
       <plugins>
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
-          <artifactId>maven-ear-plugin</artifactId>
+          <artifactId>maven-jar-plugin</artifactId>
 
           <configuration>
             <archive>
